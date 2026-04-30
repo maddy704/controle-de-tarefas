@@ -1,0 +1,10 @@
+O que foi feito: criando o repositório,os arquivos 
+necessarios, cadastrar tarefas e comitando no arquivo git.
+
+Dificuldades encontradas: qual a melhor descrição para 
+colocar no commit de forma organizada.
+
+Soluções aplicadas: no projeto (entender o que queria
+realmente atravex do commit).
+Na rotina: pensar no feriado.
+o que será feito: dia de descanço.
