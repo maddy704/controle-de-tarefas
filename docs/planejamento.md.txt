@@ -1,0 +1,15 @@
+Objetivo do projeto: criar uma lista de tarefas.
+Funcionalidades planejadas: organizar melhor nosso dia.
+Prazo de execução: 1 di.
+Tarefas diárias: 
+    05:00 - Acordo
+    06:10 - Saio de casa pra ir á escola
+    07:00 - Chego na escola
+    12:10 - saio da escola
+    13:30 - Chego no SENAI
+    15:00 - Intervalo
+    17:30 - Vou pra rodoviária
+    18:10 - Pego o ônibus pra ir pra casa
+    18:40 - Chego em casa
+    23:00 - Vou dormir
+    
